@@ -54,3 +54,4 @@ XXX downgrade, - version too old compare to the existing one
 file already exist - 2 apk with same package name and different signature, to install success , remove the previous one from the simulator
 failed with process crash, restart simulator
 
+run unit test using command line: adb shell am instrument -w test.package.name/android.test.InstrumentationTestRunner
