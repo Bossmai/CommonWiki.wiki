@@ -9,7 +9,7 @@
 **%ANDROID_HOME%\build-tools\21.1.2\;**
 
 4. simply resign jar file with below code (save as bat file)
-**jarsigner -keystore %ANDROID_HOME%\.android\debug.keystore -storepass android -keypass android %1 androiddebugkey**
+**jarsigner -keystore %ANDROID_HOME%\\.android\debug.keystore -storepass android -keypass android %1 androiddebugkey**
 **zipalign 4 %1 temp.apk**
 **del %1**
 **ren temp.apk %1**
