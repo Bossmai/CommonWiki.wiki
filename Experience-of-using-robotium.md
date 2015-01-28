@@ -16,7 +16,7 @@
 
 Tip: for jdk version upper thatn 7, using
 
-jarsigner -sigalg MD5withRSA -digestalg SHA1 -keystore %ANDROID_HOME%\.android\debug.keystore -storepass android -keypass android %1 androiddebugkey 
+jarsigner -sigalg MD5withRSA -digestalg SHA1 -keystore %ANDROID_HOME%\\.android\debug.keystore -storepass android -keypass android %1 androiddebugkey 
 
 
 5.sample xml for AndroidManifest.xml
