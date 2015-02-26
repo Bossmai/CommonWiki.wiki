@@ -2,7 +2,7 @@
 
 ###KuwoPlayer
 #####TestSource
-######[6.6.6.0](http://pan.baidu.com/s/1dDgugiH)
+######[6.6.6.0](http://pan.baidu.com/s/1pJ4wudt)
 cn.kuwo.player
 
 cn.kuwo.player.activities.EntryActivity
